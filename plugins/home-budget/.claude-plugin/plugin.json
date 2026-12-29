@@ -1,0 +1,9 @@
+{
+  "name": "home-budget",
+  "displayName": "Home Budget",
+  "version": "1.0.0",
+  "description": "Builds a 12-month household budget from receipts and bank files, with a slush fund for unplanned spending",
+  "author": {
+    "name": "YOUR-GITHUB-NAME"
+  }
+}

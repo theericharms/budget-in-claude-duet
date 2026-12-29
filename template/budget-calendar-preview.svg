@@ -1,0 +1,1105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1152" height="1714" viewBox="0 0 1152 1714" font-family="Helvetica,Arial,sans-serif" font-size="12" fill="#1f2328">
+<rect width="1152" height="1714" fill="#fff"/>
+<text x="8" y="20" text-anchor="start" font-weight="bold">Example budget calendar (every number is made up)</text>
+<rect x="8" y="32" width="14" height="14" fill="#f7a94b"/>
+<text x="28" y="44" text-anchor="start">Paid: the daily check turns a bill orange. Shown here as of March 12.</text>
+<rect x="0" y="62" width="1152" height="21" fill="#1f3a5f"/>
+<text x="8" y="77" text-anchor="start" font-weight="bold" fill="#fff">2030</text>
+<text x="302" y="77" text-anchor="end" font-weight="bold" fill="#fff">Due</text>
+<text x="366" y="77" text-anchor="end" font-weight="bold" fill="#fff">Jan</text>
+<text x="430" y="77" text-anchor="end" font-weight="bold" fill="#fff">Feb</text>
+<text x="494" y="77" text-anchor="end" font-weight="bold" fill="#fff">Mar</text>
+<text x="558" y="77" text-anchor="end" font-weight="bold" fill="#fff">Apr</text>
+<text x="622" y="77" text-anchor="end" font-weight="bold" fill="#fff">May</text>
+<text x="686" y="77" text-anchor="end" font-weight="bold" fill="#fff">Jun</text>
+<text x="750" y="77" text-anchor="end" font-weight="bold" fill="#fff">Jul</text>
+<text x="814" y="77" text-anchor="end" font-weight="bold" fill="#fff">Aug</text>
+<text x="878" y="77" text-anchor="end" font-weight="bold" fill="#fff">Sep</text>
+<text x="942" y="77" text-anchor="end" font-weight="bold" fill="#fff">Oct</text>
+<text x="1006" y="77" text-anchor="end" font-weight="bold" fill="#fff">Nov</text>
+<text x="1070" y="77" text-anchor="end" font-weight="bold" fill="#fff">Dec</text>
+<text x="1146" y="77" text-anchor="end" font-weight="bold" fill="#fff">Year</text>
+<text x="8" y="98" text-anchor="start">Money in</text>
+<text x="366" y="98" text-anchor="end">3,166.00</text>
+<text x="430" y="98" text-anchor="end">3,166.00</text>
+<text x="494" y="98" text-anchor="end">3,166.00</text>
+<text x="558" y="98" text-anchor="end">3,376.00</text>
+<text x="622" y="98" text-anchor="end">3,166.00</text>
+<text x="686" y="98" text-anchor="end">4,746.00</text>
+<text x="750" y="98" text-anchor="end">3,166.00</text>
+<text x="814" y="98" text-anchor="end">3,166.00</text>
+<text x="878" y="98" text-anchor="end">3,166.00</text>
+<text x="942" y="98" text-anchor="end">3,166.00</text>
+<text x="1006" y="98" text-anchor="end">4,746.00</text>
+<text x="1070" y="98" text-anchor="end">3,166.00</text>
+<text x="1146" y="98" text-anchor="end" font-weight="bold">41,362.00</text>
+<rect x="0" y="103" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="119" text-anchor="start">Money out</text>
+<text x="366" y="119" text-anchor="end">2,599.34</text>
+<text x="430" y="119" text-anchor="end">2,662.34</text>
+<text x="494" y="119" text-anchor="end">2,623.34</text>
+<text x="558" y="119" text-anchor="end">2,599.34</text>
+<text x="622" y="119" text-anchor="end">2,698.34</text>
+<text x="686" y="119" text-anchor="end">2,815.34</text>
+<text x="750" y="119" text-anchor="end">2,599.34</text>
+<text x="814" y="119" text-anchor="end">2,676.34</text>
+<text x="878" y="119" text-anchor="end">2,737.34</text>
+<text x="942" y="119" text-anchor="end">2,651.34</text>
+<text x="1006" y="119" text-anchor="end">2,662.34</text>
+<text x="1070" y="119" text-anchor="end">2,599.34</text>
+<text x="1146" y="119" text-anchor="end" font-weight="bold">31,924.08</text>
+<rect x="0" y="124" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="140" text-anchor="start" font-weight="bold">Left over</text>
+<text x="366" y="140" text-anchor="end" font-weight="bold">566.66</text>
+<text x="430" y="140" text-anchor="end" font-weight="bold">503.66</text>
+<text x="494" y="140" text-anchor="end" font-weight="bold">542.66</text>
+<text x="558" y="140" text-anchor="end" font-weight="bold">776.66</text>
+<text x="622" y="140" text-anchor="end" font-weight="bold">467.66</text>
+<text x="686" y="140" text-anchor="end" font-weight="bold">1,930.66</text>
+<text x="750" y="140" text-anchor="end" font-weight="bold">566.66</text>
+<text x="814" y="140" text-anchor="end" font-weight="bold">489.66</text>
+<text x="878" y="140" text-anchor="end" font-weight="bold">428.66</text>
+<text x="942" y="140" text-anchor="end" font-weight="bold">514.66</text>
+<text x="1006" y="140" text-anchor="end" font-weight="bold">2,083.66</text>
+<text x="1070" y="140" text-anchor="end" font-weight="bold">566.66</text>
+<text x="1146" y="140" text-anchor="end" font-weight="bold">9,437.92</text>
+<rect x="0" y="145" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="161" text-anchor="start" font-weight="bold">Savings at month end</text>
+<text x="366" y="161" text-anchor="end" font-weight="bold">2,300.00</text>
+<text x="430" y="161" text-anchor="end" font-weight="bold">2,726.66</text>
+<text x="494" y="161" text-anchor="end" font-weight="bold">2,950.32</text>
+<text x="558" y="161" text-anchor="end" font-weight="bold">3,492.98</text>
+<text x="622" y="161" text-anchor="end" font-weight="bold">4,269.64</text>
+<text x="686" y="161" text-anchor="end" font-weight="bold">4,737.30</text>
+<text x="750" y="161" text-anchor="end" font-weight="bold">6,667.96</text>
+<text x="814" y="161" text-anchor="end" font-weight="bold">7,234.62</text>
+<text x="878" y="161" text-anchor="end" font-weight="bold">7,724.28</text>
+<text x="942" y="161" text-anchor="end" font-weight="bold">8,152.94</text>
+<text x="1006" y="161" text-anchor="end" font-weight="bold">8,667.60</text>
+<text x="1070" y="161" text-anchor="end" font-weight="bold">10,751.26</text>
+<text x="1146" y="161" text-anchor="end" font-weight="bold">10,751.26</text>
+<rect x="0" y="166" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="182" text-anchor="start">Unspent slush fund moved to savings</text>
+<text x="366" y="182" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="182" text-anchor="end">426.66</text>
+<text x="494" y="182" text-anchor="end">223.66</text>
+<text x="558" y="182" text-anchor="end">542.66</text>
+<text x="622" y="182" text-anchor="end">776.66</text>
+<text x="686" y="182" text-anchor="end">467.66</text>
+<text x="750" y="182" text-anchor="end">1,930.66</text>
+<text x="814" y="182" text-anchor="end">566.66</text>
+<text x="878" y="182" text-anchor="end">489.66</text>
+<text x="942" y="182" text-anchor="end">428.66</text>
+<text x="1006" y="182" text-anchor="end">514.66</text>
+<text x="1070" y="182" text-anchor="end">2,083.66</text>
+<text x="1146" y="182" text-anchor="end" font-weight="bold">8,451.26</text>
+<rect x="0" y="187" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="203" text-anchor="start">Savings to start the year</text>
+<text x="366" y="203" text-anchor="end">2,300.00</text>
+<text x="430" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="203" text-anchor="end" fill="#9aa4af">–</text>
+<rect x="0" y="208" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="209" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="224" text-anchor="start" font-weight="bold">MONEY IN</text>
+<text x="8" y="245" text-anchor="start">Paychecks this month</text>
+<text x="366" y="245" text-anchor="end">2</text>
+<text x="430" y="245" text-anchor="end">2</text>
+<text x="494" y="245" text-anchor="end">2</text>
+<text x="558" y="245" text-anchor="end">2</text>
+<text x="622" y="245" text-anchor="end">2</text>
+<text x="686" y="245" text-anchor="end">3</text>
+<text x="750" y="245" text-anchor="end">2</text>
+<text x="814" y="245" text-anchor="end">2</text>
+<text x="878" y="245" text-anchor="end">2</text>
+<text x="942" y="245" text-anchor="end">2</text>
+<text x="1006" y="245" text-anchor="end">3</text>
+<text x="1070" y="245" text-anchor="end">2</text>
+<text x="1146" y="245" text-anchor="end" font-weight="bold">26</text>
+<rect x="0" y="250" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="266" text-anchor="start">Take-home pay per paycheck</text>
+<text x="366" y="266" text-anchor="end">1,580.00</text>
+<text x="430" y="266" text-anchor="end">1,580.00</text>
+<text x="494" y="266" text-anchor="end">1,580.00</text>
+<text x="558" y="266" text-anchor="end">1,580.00</text>
+<text x="622" y="266" text-anchor="end">1,580.00</text>
+<text x="686" y="266" text-anchor="end">1,580.00</text>
+<text x="750" y="266" text-anchor="end">1,580.00</text>
+<text x="814" y="266" text-anchor="end">1,580.00</text>
+<text x="878" y="266" text-anchor="end">1,580.00</text>
+<text x="942" y="266" text-anchor="end">1,580.00</text>
+<text x="1006" y="266" text-anchor="end">1,580.00</text>
+<text x="1070" y="266" text-anchor="end">1,580.00</text>
+<rect x="0" y="271" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="287" text-anchor="start">Pay this month</text>
+<text x="366" y="287" text-anchor="end">3,160.00</text>
+<text x="430" y="287" text-anchor="end">3,160.00</text>
+<text x="494" y="287" text-anchor="end">3,160.00</text>
+<text x="558" y="287" text-anchor="end">3,160.00</text>
+<text x="622" y="287" text-anchor="end">3,160.00</text>
+<text x="686" y="287" text-anchor="end">4,740.00</text>
+<text x="750" y="287" text-anchor="end">3,160.00</text>
+<text x="814" y="287" text-anchor="end">3,160.00</text>
+<text x="878" y="287" text-anchor="end">3,160.00</text>
+<text x="942" y="287" text-anchor="end">3,160.00</text>
+<text x="1006" y="287" text-anchor="end">4,740.00</text>
+<text x="1070" y="287" text-anchor="end">3,160.00</text>
+<text x="1146" y="287" text-anchor="end" font-weight="bold">41,080.00</text>
+<rect x="0" y="292" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="308" text-anchor="start">Savings interest</text>
+<text x="366" y="308" text-anchor="end">6.00</text>
+<text x="430" y="308" text-anchor="end">6.00</text>
+<text x="494" y="308" text-anchor="end">6.00</text>
+<text x="558" y="308" text-anchor="end">6.00</text>
+<text x="622" y="308" text-anchor="end">6.00</text>
+<text x="686" y="308" text-anchor="end">6.00</text>
+<text x="750" y="308" text-anchor="end">6.00</text>
+<text x="814" y="308" text-anchor="end">6.00</text>
+<text x="878" y="308" text-anchor="end">6.00</text>
+<text x="942" y="308" text-anchor="end">6.00</text>
+<text x="1006" y="308" text-anchor="end">6.00</text>
+<text x="1070" y="308" text-anchor="end">6.00</text>
+<text x="1146" y="308" text-anchor="end" font-weight="bold">72.00</text>
+<rect x="0" y="313" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="329" text-anchor="start">Other money in</text>
+<text x="366" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="329" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="329" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="334" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="350" text-anchor="start">One-time money, such as a refund</text>
+<text x="366" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="350" text-anchor="end">210.00</text>
+<text x="622" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="350" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="350" text-anchor="end" font-weight="bold">210.00</text>
+<rect x="0" y="355" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="356" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="371" text-anchor="start" font-weight="bold">Total money in</text>
+<text x="366" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="430" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="494" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="558" y="371" text-anchor="end" font-weight="bold">3,376.00</text>
+<text x="622" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="686" y="371" text-anchor="end" font-weight="bold">4,746.00</text>
+<text x="750" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="814" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="878" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="942" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="1006" y="371" text-anchor="end" font-weight="bold">4,746.00</text>
+<text x="1070" y="371" text-anchor="end" font-weight="bold">3,166.00</text>
+<text x="1146" y="371" text-anchor="end" font-weight="bold">41,362.00</text>
+<rect x="0" y="376" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="377" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="392" text-anchor="start" font-weight="bold">BILLS</text>
+<text x="8" y="413" text-anchor="start">Rent or mortgage</text>
+<text x="302" y="413" text-anchor="end" fill="#59636e">1</text>
+<rect x="309" y="399" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="413" text-anchor="end">1,450.00</text>
+<rect x="373" y="399" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="413" text-anchor="end">1,450.00</text>
+<rect x="437" y="399" width="62" height="19" fill="#f7a94b"/>
+<text x="494" y="413" text-anchor="end">1,450.00</text>
+<text x="558" y="413" text-anchor="end">1,450.00</text>
+<text x="622" y="413" text-anchor="end">1,450.00</text>
+<text x="686" y="413" text-anchor="end">1,450.00</text>
+<text x="750" y="413" text-anchor="end">1,450.00</text>
+<text x="814" y="413" text-anchor="end">1,450.00</text>
+<text x="878" y="413" text-anchor="end">1,450.00</text>
+<text x="942" y="413" text-anchor="end">1,450.00</text>
+<text x="1006" y="413" text-anchor="end">1,450.00</text>
+<text x="1070" y="413" text-anchor="end">1,450.00</text>
+<text x="1146" y="413" text-anchor="end" font-weight="bold">17,400.00</text>
+<rect x="0" y="418" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="434" text-anchor="start">Property tax</text>
+<text x="366" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="434" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="434" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="439" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="455" text-anchor="start">Home or renters insurance</text>
+<text x="302" y="455" text-anchor="end" fill="#59636e">18</text>
+<text x="366" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="455" text-anchor="end">216.00</text>
+<text x="750" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="455" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="455" text-anchor="end" font-weight="bold">216.00</text>
+<rect x="0" y="460" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="476" text-anchor="start">Building or HOA dues</text>
+<text x="366" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="476" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="476" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="481" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="497" text-anchor="start">Electricity and gas</text>
+<text x="302" y="497" text-anchor="end" fill="#59636e">12</text>
+<rect x="309" y="483" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="497" text-anchor="end">94.00</text>
+<rect x="373" y="483" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="497" text-anchor="end">94.00</text>
+<rect x="437" y="483" width="62" height="19" fill="#f7a94b"/>
+<text x="494" y="497" text-anchor="end">94.00</text>
+<text x="558" y="497" text-anchor="end">94.00</text>
+<text x="622" y="497" text-anchor="end">94.00</text>
+<text x="686" y="497" text-anchor="end">94.00</text>
+<text x="750" y="497" text-anchor="end">94.00</text>
+<text x="814" y="497" text-anchor="end">94.00</text>
+<text x="878" y="497" text-anchor="end">94.00</text>
+<text x="942" y="497" text-anchor="end">94.00</text>
+<text x="1006" y="497" text-anchor="end">94.00</text>
+<text x="1070" y="497" text-anchor="end">94.00</text>
+<text x="1146" y="497" text-anchor="end" font-weight="bold">1,128.00</text>
+<rect x="0" y="502" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="518" text-anchor="start">Water and sewer</text>
+<text x="302" y="518" text-anchor="end" fill="#59636e">20</text>
+<rect x="309" y="504" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="518" text-anchor="end">41.00</text>
+<rect x="373" y="504" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="518" text-anchor="end">41.00</text>
+<text x="494" y="518" text-anchor="end">41.00</text>
+<text x="558" y="518" text-anchor="end">41.00</text>
+<text x="622" y="518" text-anchor="end">41.00</text>
+<text x="686" y="518" text-anchor="end">41.00</text>
+<text x="750" y="518" text-anchor="end">41.00</text>
+<text x="814" y="518" text-anchor="end">41.00</text>
+<text x="878" y="518" text-anchor="end">41.00</text>
+<text x="942" y="518" text-anchor="end">41.00</text>
+<text x="1006" y="518" text-anchor="end">41.00</text>
+<text x="1070" y="518" text-anchor="end">41.00</text>
+<text x="1146" y="518" text-anchor="end" font-weight="bold">492.00</text>
+<rect x="0" y="523" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="539" text-anchor="start">Garbage</text>
+<text x="302" y="539" text-anchor="end" fill="#59636e">7</text>
+<text x="366" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<rect x="373" y="525" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="539" text-anchor="end">63.00</text>
+<text x="494" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="539" text-anchor="end">63.00</text>
+<text x="686" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="539" text-anchor="end">63.00</text>
+<text x="878" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="539" text-anchor="end">63.00</text>
+<text x="1070" y="539" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="539" text-anchor="end" font-weight="bold">252.00</text>
+<rect x="0" y="544" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="560" text-anchor="start">Internet</text>
+<text x="302" y="560" text-anchor="end" fill="#59636e">9</text>
+<rect x="309" y="546" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="560" text-anchor="end">58.00</text>
+<rect x="373" y="546" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="560" text-anchor="end">58.00</text>
+<rect x="437" y="546" width="62" height="19" fill="#f7a94b"/>
+<text x="494" y="560" text-anchor="end">58.00</text>
+<text x="558" y="560" text-anchor="end">58.00</text>
+<text x="622" y="560" text-anchor="end">58.00</text>
+<text x="686" y="560" text-anchor="end">58.00</text>
+<text x="750" y="560" text-anchor="end">58.00</text>
+<text x="814" y="560" text-anchor="end">58.00</text>
+<text x="878" y="560" text-anchor="end">58.00</text>
+<text x="942" y="560" text-anchor="end">58.00</text>
+<text x="1006" y="560" text-anchor="end">58.00</text>
+<text x="1070" y="560" text-anchor="end">58.00</text>
+<text x="1146" y="560" text-anchor="end" font-weight="bold">696.00</text>
+<rect x="0" y="565" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="581" text-anchor="start">Mobile phone</text>
+<text x="302" y="581" text-anchor="end" fill="#59636e">22</text>
+<rect x="309" y="567" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="581" text-anchor="end">47.00</text>
+<rect x="373" y="567" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="581" text-anchor="end">47.00</text>
+<text x="494" y="581" text-anchor="end">47.00</text>
+<text x="558" y="581" text-anchor="end">47.00</text>
+<text x="622" y="581" text-anchor="end">47.00</text>
+<text x="686" y="581" text-anchor="end">47.00</text>
+<text x="750" y="581" text-anchor="end">47.00</text>
+<text x="814" y="581" text-anchor="end">47.00</text>
+<text x="878" y="581" text-anchor="end">47.00</text>
+<text x="942" y="581" text-anchor="end">47.00</text>
+<text x="1006" y="581" text-anchor="end">47.00</text>
+<text x="1070" y="581" text-anchor="end">47.00</text>
+<text x="1146" y="581" text-anchor="end" font-weight="bold">564.00</text>
+<rect x="0" y="586" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="602" text-anchor="start">Car payment</text>
+<text x="366" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="602" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="602" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="607" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="623" text-anchor="start">Car insurance</text>
+<text x="302" y="623" text-anchor="end" fill="#59636e">5</text>
+<rect x="309" y="609" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="623" text-anchor="end">71.00</text>
+<rect x="373" y="609" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="623" text-anchor="end">71.00</text>
+<rect x="437" y="609" width="62" height="19" fill="#f7a94b"/>
+<text x="494" y="623" text-anchor="end">71.00</text>
+<text x="558" y="623" text-anchor="end">71.00</text>
+<text x="622" y="623" text-anchor="end">71.00</text>
+<text x="686" y="623" text-anchor="end">71.00</text>
+<text x="750" y="623" text-anchor="end">71.00</text>
+<text x="814" y="623" text-anchor="end">71.00</text>
+<text x="878" y="623" text-anchor="end">71.00</text>
+<text x="942" y="623" text-anchor="end">71.00</text>
+<text x="1006" y="623" text-anchor="end">71.00</text>
+<text x="1070" y="623" text-anchor="end">71.00</text>
+<text x="1146" y="623" text-anchor="end" font-weight="bold">852.00</text>
+<rect x="0" y="628" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="644" text-anchor="start">Car registration</text>
+<text x="366" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="644" text-anchor="end">138.00</text>
+<text x="942" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="644" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="644" text-anchor="end" font-weight="bold">138.00</text>
+<rect x="0" y="649" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="665" text-anchor="start">Health insurance you pay yourself</text>
+<text x="366" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="665" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="665" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="670" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="686" text-anchor="start">Estimated taxes</text>
+<text x="366" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="686" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="686" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="691" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="692" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="707" text-anchor="start" font-weight="bold">Total bills</text>
+<text x="366" y="707" text-anchor="end" font-weight="bold">1,761.00</text>
+<text x="430" y="707" text-anchor="end" font-weight="bold">1,824.00</text>
+<text x="494" y="707" text-anchor="end" font-weight="bold">1,761.00</text>
+<text x="558" y="707" text-anchor="end" font-weight="bold">1,761.00</text>
+<text x="622" y="707" text-anchor="end" font-weight="bold">1,824.00</text>
+<text x="686" y="707" text-anchor="end" font-weight="bold">1,977.00</text>
+<text x="750" y="707" text-anchor="end" font-weight="bold">1,761.00</text>
+<text x="814" y="707" text-anchor="end" font-weight="bold">1,824.00</text>
+<text x="878" y="707" text-anchor="end" font-weight="bold">1,899.00</text>
+<text x="942" y="707" text-anchor="end" font-weight="bold">1,761.00</text>
+<text x="1006" y="707" text-anchor="end" font-weight="bold">1,824.00</text>
+<text x="1070" y="707" text-anchor="end" font-weight="bold">1,761.00</text>
+<text x="1146" y="707" text-anchor="end" font-weight="bold">21,738.00</text>
+<rect x="0" y="712" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="713" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="728" text-anchor="start" font-weight="bold">SUBSCRIPTIONS</text>
+<text x="8" y="749" text-anchor="start">Video streaming</text>
+<text x="302" y="749" text-anchor="end" fill="#59636e">14</text>
+<rect x="309" y="735" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="749" text-anchor="end">13.00</text>
+<rect x="373" y="735" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="749" text-anchor="end">13.00</text>
+<text x="494" y="749" text-anchor="end">13.00</text>
+<text x="558" y="749" text-anchor="end">13.00</text>
+<text x="622" y="749" text-anchor="end">13.00</text>
+<text x="686" y="749" text-anchor="end">13.00</text>
+<text x="750" y="749" text-anchor="end">13.00</text>
+<text x="814" y="749" text-anchor="end">13.00</text>
+<text x="878" y="749" text-anchor="end">13.00</text>
+<text x="942" y="749" text-anchor="end">13.00</text>
+<text x="1006" y="749" text-anchor="end">13.00</text>
+<text x="1070" y="749" text-anchor="end">13.00</text>
+<text x="1146" y="749" text-anchor="end" font-weight="bold">156.00</text>
+<rect x="0" y="754" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="770" text-anchor="start">Music</text>
+<text x="302" y="770" text-anchor="end" fill="#59636e">27</text>
+<rect x="309" y="756" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="770" text-anchor="end">11.00</text>
+<rect x="373" y="756" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="770" text-anchor="end">11.00</text>
+<text x="494" y="770" text-anchor="end">11.00</text>
+<text x="558" y="770" text-anchor="end">11.00</text>
+<text x="622" y="770" text-anchor="end">11.00</text>
+<text x="686" y="770" text-anchor="end">11.00</text>
+<text x="750" y="770" text-anchor="end">11.00</text>
+<text x="814" y="770" text-anchor="end">11.00</text>
+<text x="878" y="770" text-anchor="end">11.00</text>
+<text x="942" y="770" text-anchor="end">11.00</text>
+<text x="1006" y="770" text-anchor="end">11.00</text>
+<text x="1070" y="770" text-anchor="end">11.00</text>
+<text x="1146" y="770" text-anchor="end" font-weight="bold">132.00</text>
+<rect x="0" y="775" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="791" text-anchor="start">Cloud storage</text>
+<text x="302" y="791" text-anchor="end" fill="#59636e">3</text>
+<text x="366" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<rect x="437" y="777" width="62" height="19" fill="#f7a94b"/>
+<text x="494" y="791" text-anchor="end">24.00</text>
+<text x="558" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="791" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="791" text-anchor="end" font-weight="bold">24.00</text>
+<rect x="0" y="796" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="812" text-anchor="start">Shopping membership</text>
+<text x="302" y="812" text-anchor="end" fill="#59636e">16</text>
+<text x="366" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="812" text-anchor="end">52.00</text>
+<text x="1006" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="812" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="812" text-anchor="end" font-weight="bold">52.00</text>
+<rect x="0" y="817" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="833" text-anchor="start">Yearly app</text>
+<text x="302" y="833" text-anchor="end" fill="#59636e">21</text>
+<text x="366" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="833" text-anchor="end">36.00</text>
+<text x="686" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="833" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="833" text-anchor="end" font-weight="bold">36.00</text>
+<rect x="0" y="838" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="839" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="854" text-anchor="start" font-weight="bold">Total subscriptions</text>
+<text x="366" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="430" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="494" y="854" text-anchor="end" font-weight="bold">48.00</text>
+<text x="558" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="622" y="854" text-anchor="end" font-weight="bold">60.00</text>
+<text x="686" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="750" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="814" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="878" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="942" y="854" text-anchor="end" font-weight="bold">76.00</text>
+<text x="1006" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="1070" y="854" text-anchor="end" font-weight="bold">24.00</text>
+<text x="1146" y="854" text-anchor="end" font-weight="bold">400.00</text>
+<rect x="0" y="859" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="860" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="875" text-anchor="start" font-weight="bold">WORK AND SIDE PROJECTS</text>
+<text x="8" y="896" text-anchor="start">Software for work</text>
+<text x="302" y="896" text-anchor="end" fill="#59636e">11</text>
+<rect x="309" y="882" width="62" height="19" fill="#f7a94b"/>
+<text x="366" y="896" text-anchor="end">9.00</text>
+<rect x="373" y="882" width="62" height="19" fill="#f7a94b"/>
+<text x="430" y="896" text-anchor="end">9.00</text>
+<rect x="437" y="882" width="62" height="19" fill="#f7a94b"/>
+<text x="494" y="896" text-anchor="end">9.00</text>
+<text x="558" y="896" text-anchor="end">9.00</text>
+<text x="622" y="896" text-anchor="end">9.00</text>
+<text x="686" y="896" text-anchor="end">9.00</text>
+<text x="750" y="896" text-anchor="end">9.00</text>
+<text x="814" y="896" text-anchor="end">9.00</text>
+<text x="878" y="896" text-anchor="end">9.00</text>
+<text x="942" y="896" text-anchor="end">9.00</text>
+<text x="1006" y="896" text-anchor="end">9.00</text>
+<text x="1070" y="896" text-anchor="end">9.00</text>
+<text x="1146" y="896" text-anchor="end" font-weight="bold">108.00</text>
+<rect x="0" y="901" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="917" text-anchor="start">Domain names</text>
+<text x="302" y="917" text-anchor="end" fill="#59636e">8</text>
+<text x="366" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="917" text-anchor="end">14.00</text>
+<text x="878" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="917" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="917" text-anchor="end" font-weight="bold">14.00</text>
+<rect x="0" y="922" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="923" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="938" text-anchor="start" font-weight="bold">Total work and side projects</text>
+<text x="366" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="430" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="494" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="558" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="622" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="686" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="750" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="814" y="938" text-anchor="end" font-weight="bold">23.00</text>
+<text x="878" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="942" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="1006" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="1070" y="938" text-anchor="end" font-weight="bold">9.00</text>
+<text x="1146" y="938" text-anchor="end" font-weight="bold">122.00</text>
+<rect x="0" y="943" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="944" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="959" text-anchor="start" font-weight="bold">EVERYDAY</text>
+<text x="8" y="980" text-anchor="start">Groceries</text>
+<text x="366" y="980" text-anchor="end">418.67</text>
+<text x="430" y="980" text-anchor="end">418.67</text>
+<text x="494" y="980" text-anchor="end">418.67</text>
+<text x="558" y="980" text-anchor="end">418.67</text>
+<text x="622" y="980" text-anchor="end">418.67</text>
+<text x="686" y="980" text-anchor="end">418.67</text>
+<text x="750" y="980" text-anchor="end">418.67</text>
+<text x="814" y="980" text-anchor="end">418.67</text>
+<text x="878" y="980" text-anchor="end">418.67</text>
+<text x="942" y="980" text-anchor="end">418.67</text>
+<text x="1006" y="980" text-anchor="end">418.67</text>
+<text x="1070" y="980" text-anchor="end">418.67</text>
+<text x="1146" y="980" text-anchor="end" font-weight="bold">5,024.04</text>
+<rect x="0" y="985" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1001" text-anchor="start">Household and big stores</text>
+<text x="366" y="1001" text-anchor="end">115.67</text>
+<text x="430" y="1001" text-anchor="end">115.67</text>
+<text x="494" y="1001" text-anchor="end">115.67</text>
+<text x="558" y="1001" text-anchor="end">115.67</text>
+<text x="622" y="1001" text-anchor="end">115.67</text>
+<text x="686" y="1001" text-anchor="end">115.67</text>
+<text x="750" y="1001" text-anchor="end">115.67</text>
+<text x="814" y="1001" text-anchor="end">115.67</text>
+<text x="878" y="1001" text-anchor="end">115.67</text>
+<text x="942" y="1001" text-anchor="end">115.67</text>
+<text x="1006" y="1001" text-anchor="end">115.67</text>
+<text x="1070" y="1001" text-anchor="end">115.67</text>
+<text x="1146" y="1001" text-anchor="end" font-weight="bold">1,388.04</text>
+<rect x="0" y="1006" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1022" text-anchor="start">Gas</text>
+<text x="366" y="1022" text-anchor="end">54.00</text>
+<text x="430" y="1022" text-anchor="end">54.00</text>
+<text x="494" y="1022" text-anchor="end">54.00</text>
+<text x="558" y="1022" text-anchor="end">54.00</text>
+<text x="622" y="1022" text-anchor="end">54.00</text>
+<text x="686" y="1022" text-anchor="end">54.00</text>
+<text x="750" y="1022" text-anchor="end">54.00</text>
+<text x="814" y="1022" text-anchor="end">54.00</text>
+<text x="878" y="1022" text-anchor="end">54.00</text>
+<text x="942" y="1022" text-anchor="end">54.00</text>
+<text x="1006" y="1022" text-anchor="end">54.00</text>
+<text x="1070" y="1022" text-anchor="end">54.00</text>
+<text x="1146" y="1022" text-anchor="end" font-weight="bold">648.00</text>
+<rect x="0" y="1027" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1043" text-anchor="start">Pets</text>
+<text x="366" y="1043" text-anchor="end">42.00</text>
+<text x="430" y="1043" text-anchor="end">42.00</text>
+<text x="494" y="1043" text-anchor="end">42.00</text>
+<text x="558" y="1043" text-anchor="end">42.00</text>
+<text x="622" y="1043" text-anchor="end">42.00</text>
+<text x="686" y="1043" text-anchor="end">42.00</text>
+<text x="750" y="1043" text-anchor="end">42.00</text>
+<text x="814" y="1043" text-anchor="end">42.00</text>
+<text x="878" y="1043" text-anchor="end">42.00</text>
+<text x="942" y="1043" text-anchor="end">42.00</text>
+<text x="1006" y="1043" text-anchor="end">42.00</text>
+<text x="1070" y="1043" text-anchor="end">42.00</text>
+<text x="1146" y="1043" text-anchor="end" font-weight="bold">504.00</text>
+<rect x="0" y="1048" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1049" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="1064" text-anchor="start" font-weight="bold">Total everyday</text>
+<text x="366" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="430" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="494" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="558" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="622" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="686" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="750" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="814" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="878" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="942" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="1006" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="1070" y="1064" text-anchor="end" font-weight="bold">630.34</text>
+<text x="1146" y="1064" text-anchor="end" font-weight="bold">7,564.08</text>
+<rect x="0" y="1069" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1070" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="1085" text-anchor="start" font-weight="bold">SAVINGS GOALS</text>
+<text x="8" y="1106" text-anchor="start">Other savings goal</text>
+<text x="366" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1106" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1106" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1111" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1112" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="1127" text-anchor="start" font-weight="bold">Total savings goals</text>
+<text x="366" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="430" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="494" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="558" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="622" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="686" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="750" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="814" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="878" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="942" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="1006" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="1070" y="1127" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="1146" y="1127" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1132" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1133" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="1148" text-anchor="start" font-weight="bold">INVESTMENT CONTRIBUTIONS</text>
+<text x="8" y="1169" text-anchor="start">Retirement</text>
+<text x="366" y="1169" text-anchor="end">175.00</text>
+<text x="430" y="1169" text-anchor="end">175.00</text>
+<text x="494" y="1169" text-anchor="end">175.00</text>
+<text x="558" y="1169" text-anchor="end">175.00</text>
+<text x="622" y="1169" text-anchor="end">175.00</text>
+<text x="686" y="1169" text-anchor="end">175.00</text>
+<text x="750" y="1169" text-anchor="end">175.00</text>
+<text x="814" y="1169" text-anchor="end">175.00</text>
+<text x="878" y="1169" text-anchor="end">175.00</text>
+<text x="942" y="1169" text-anchor="end">175.00</text>
+<text x="1006" y="1169" text-anchor="end">175.00</text>
+<text x="1070" y="1169" text-anchor="end">175.00</text>
+<text x="1146" y="1169" text-anchor="end" font-weight="bold">2,100.00</text>
+<rect x="0" y="1174" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1190" text-anchor="start">Brokerage account</text>
+<text x="366" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1190" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1190" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1195" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1211" text-anchor="start">Other investment</text>
+<text x="366" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1211" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1211" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1216" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1217" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="1232" text-anchor="start" font-weight="bold">Total investment contributions</text>
+<text x="366" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="430" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="494" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="558" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="622" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="686" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="750" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="814" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="878" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="942" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="1006" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="1070" y="1232" text-anchor="end" font-weight="bold">175.00</text>
+<text x="1146" y="1232" text-anchor="end" font-weight="bold">2,100.00</text>
+<rect x="0" y="1237" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1238" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="1253" text-anchor="start" font-weight="bold">SLUSH FUND</text>
+<text x="8" y="1274" text-anchor="start">In the fund when the month starts</text>
+<text x="366" y="1274" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1274" text-anchor="end">566.66</text>
+<text x="494" y="1274" text-anchor="end">503.66</text>
+<text x="558" y="1274" text-anchor="end">542.66</text>
+<text x="622" y="1274" text-anchor="end">776.66</text>
+<text x="686" y="1274" text-anchor="end">467.66</text>
+<text x="750" y="1274" text-anchor="end">1,930.66</text>
+<text x="814" y="1274" text-anchor="end">566.66</text>
+<text x="878" y="1274" text-anchor="end">489.66</text>
+<text x="942" y="1274" text-anchor="end">428.66</text>
+<text x="1006" y="1274" text-anchor="end">514.66</text>
+<text x="1070" y="1274" text-anchor="end">2,083.66</text>
+<rect x="0" y="1279" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1295" text-anchor="start">Left over from this month, added</text>
+<text x="366" y="1295" text-anchor="end">566.66</text>
+<text x="430" y="1295" text-anchor="end">503.66</text>
+<text x="494" y="1295" text-anchor="end">542.66</text>
+<text x="558" y="1295" text-anchor="end">776.66</text>
+<text x="622" y="1295" text-anchor="end">467.66</text>
+<text x="686" y="1295" text-anchor="end">1,930.66</text>
+<text x="750" y="1295" text-anchor="end">566.66</text>
+<text x="814" y="1295" text-anchor="end">489.66</text>
+<text x="878" y="1295" text-anchor="end">428.66</text>
+<text x="942" y="1295" text-anchor="end">514.66</text>
+<text x="1006" y="1295" text-anchor="end">2,083.66</text>
+<text x="1070" y="1295" text-anchor="end">566.66</text>
+<text x="1146" y="1295" text-anchor="end" font-weight="bold">9,437.92</text>
+<rect x="0" y="1300" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1316" text-anchor="start">Unplanned expenses, taken out</text>
+<text x="366" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1316" text-anchor="end">140.00</text>
+<text x="494" y="1316" text-anchor="end">280.00</text>
+<text x="558" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1316" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1316" text-anchor="end" font-weight="bold">420.00</text>
+<rect x="0" y="1321" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1337" text-anchor="start">Unspent, moved to savings at month end</text>
+<text x="366" y="1337" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1337" text-anchor="end">426.66</text>
+<text x="494" y="1337" text-anchor="end">223.66</text>
+<text x="558" y="1337" text-anchor="end">542.66</text>
+<text x="622" y="1337" text-anchor="end">776.66</text>
+<text x="686" y="1337" text-anchor="end">467.66</text>
+<text x="750" y="1337" text-anchor="end">1,930.66</text>
+<text x="814" y="1337" text-anchor="end">566.66</text>
+<text x="878" y="1337" text-anchor="end">489.66</text>
+<text x="942" y="1337" text-anchor="end">428.66</text>
+<text x="1006" y="1337" text-anchor="end">514.66</text>
+<text x="1070" y="1337" text-anchor="end">2,083.66</text>
+<text x="1146" y="1337" text-anchor="end" font-weight="bold">8,451.26</text>
+<rect x="0" y="1342" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1358" text-anchor="start">Ready for next month's fund</text>
+<text x="366" y="1358" text-anchor="end">566.66</text>
+<text x="430" y="1358" text-anchor="end">503.66</text>
+<text x="494" y="1358" text-anchor="end">542.66</text>
+<text x="558" y="1358" text-anchor="end">776.66</text>
+<text x="622" y="1358" text-anchor="end">467.66</text>
+<text x="686" y="1358" text-anchor="end">1,930.66</text>
+<text x="750" y="1358" text-anchor="end">566.66</text>
+<text x="814" y="1358" text-anchor="end">489.66</text>
+<text x="878" y="1358" text-anchor="end">428.66</text>
+<text x="942" y="1358" text-anchor="end">514.66</text>
+<text x="1006" y="1358" text-anchor="end">2,083.66</text>
+<text x="1070" y="1358" text-anchor="end">566.66</text>
+<text x="1146" y="1358" text-anchor="end" font-weight="bold">566.66</text>
+<rect x="0" y="1363" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1364" width="1152" height="21" fill="#dbe5f1"/>
+<text x="8" y="1379" text-anchor="start" font-weight="bold">UNPLANNED EXPENSES, paid from the slush fund</text>
+<text x="8" y="1400" text-anchor="start">Eating out</text>
+<text x="366" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1400" text-anchor="end">88.00</text>
+<text x="494" y="1400" text-anchor="end">104.00</text>
+<text x="558" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1400" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1400" text-anchor="end" font-weight="bold">192.00</text>
+<rect x="0" y="1405" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1421" text-anchor="start">Rides, tolls and parking</text>
+<text x="366" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1421" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1421" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1426" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1442" text-anchor="start">Medical and pharmacy</text>
+<text x="366" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1442" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1442" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1447" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1463" text-anchor="start">Vet</text>
+<text x="366" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1463" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1463" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1468" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1484" text-anchor="start">Movies, shows and events</text>
+<text x="366" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1484" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1484" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1489" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1505" text-anchor="start">Clothes and other shopping</text>
+<text x="366" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1505" text-anchor="end">52.00</text>
+<text x="494" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1505" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1505" text-anchor="end" font-weight="bold">52.00</text>
+<rect x="0" y="1510" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1526" text-anchor="start">Hobbies</text>
+<text x="366" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1526" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1526" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1531" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1547" text-anchor="start">Home and garden</text>
+<text x="366" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1547" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1547" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1552" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1568" text-anchor="start">Personal care</text>
+<text x="366" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1568" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1568" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1573" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1589" text-anchor="start">Gifts and travel</text>
+<text x="366" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1589" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1589" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1594" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1610" text-anchor="start">Car repair</text>
+<text x="366" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1610" text-anchor="end">176.00</text>
+<text x="558" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1610" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1610" text-anchor="end" font-weight="bold">176.00</text>
+<rect x="0" y="1615" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1631" text-anchor="start">Big one-off purchases</text>
+<text x="366" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1631" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1631" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1636" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1652" text-anchor="start">Cash and payment apps</text>
+<text x="366" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="430" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="494" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="558" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="622" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="686" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="750" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="814" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="878" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="942" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1006" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1070" y="1652" text-anchor="end" fill="#9aa4af">–</text>
+<text x="1146" y="1652" text-anchor="end" font-weight="bold">0.00</text>
+<rect x="0" y="1657" width="1152" height="1" fill="#e5e7eb"/>
+<rect x="0" y="1658" width="1152" height="21" fill="#f3f4f6"/>
+<text x="8" y="1673" text-anchor="start" font-weight="bold">Total unplanned expenses</text>
+<text x="366" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="430" y="1673" text-anchor="end" font-weight="bold">140.00</text>
+<text x="494" y="1673" text-anchor="end" font-weight="bold">280.00</text>
+<text x="558" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="622" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="686" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="750" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="814" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="878" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="942" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="1006" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="1070" y="1673" text-anchor="end" font-weight="bold" fill="#9aa4af">–</text>
+<text x="1146" y="1673" text-anchor="end" font-weight="bold">420.00</text>
+<rect x="0" y="1678" width="1152" height="1" fill="#e5e7eb"/>
+<text x="8" y="1694" text-anchor="start">For comparison, what these averaged before</text>
+<text x="366" y="1694" text-anchor="end">515.33</text>
+<text x="430" y="1694" text-anchor="end">515.33</text>
+<text x="494" y="1694" text-anchor="end">515.33</text>
+<text x="558" y="1694" text-anchor="end">515.33</text>
+<text x="622" y="1694" text-anchor="end">515.33</text>
+<text x="686" y="1694" text-anchor="end">515.33</text>
+<text x="750" y="1694" text-anchor="end">515.33</text>
+<text x="814" y="1694" text-anchor="end">515.33</text>
+<text x="878" y="1694" text-anchor="end">515.33</text>
+<text x="942" y="1694" text-anchor="end">515.33</text>
+<text x="1006" y="1694" text-anchor="end">515.33</text>
+<text x="1070" y="1694" text-anchor="end">515.33</text>
+<text x="1146" y="1694" text-anchor="end" font-weight="bold">6,183.96</text>
+<rect x="0" y="1699" width="1152" height="1" fill="#e5e7eb"/>
+</svg>

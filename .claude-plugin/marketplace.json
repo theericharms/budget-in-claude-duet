@@ -1,0 +1,14 @@
+{
+  "name": "home-budget-kit",
+  "description": "A guided way to build a household budget from your email and bank files",
+  "owner": {
+    "name": "YOUR-GITHUB-NAME"
+  },
+  "plugins": [
+    {
+      "name": "home-budget",
+      "source": "./plugins/home-budget",
+      "description": "Builds a 12-month household budget from receipts and bank files, with a slush fund for unplanned spending"
+    }
+  ]
+}

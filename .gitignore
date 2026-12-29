@@ -1,0 +1,26 @@
+# Never commit bank files, bills or a filled-in budget.
+*.csv
+*.tsv
+*.pdf
+*.xls
+*.xlsx
+*.xlsm
+*.ods
+*.numbers
+*.ofx
+*.qfx
+*.qbo
+*.qif
+*.zip
+screenshots/
+private/
+
+# The two sheets that belong in this repo: one blank, one made up.
+!template/budget-template.xlsx
+!template/budget-example.xlsx
+
+# System files
+.DS_Store
+Thumbs.db
+desktop.ini
+__MACOSX/
